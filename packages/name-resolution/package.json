@@ -8,7 +8,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsup src/index.ts --format esm,cjs --dts",
+    "build": "node init && tsup src/index.ts --format esm,cjs --dts",
     "lint": "eslint . --ext .js,.jsx,.ts,.tsx --fix",
     "test": "ts-mocha -p tsconfig.json tests/**/*.test.ts"
   },
