@@ -69,8 +69,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
-.env.test
 .env.sh
 
 # parcel-bundler cache (https://parceljs.org/)
@@ -117,3 +115,4 @@ dist
 .DS_Store
 
 .nova/
+config.bat
